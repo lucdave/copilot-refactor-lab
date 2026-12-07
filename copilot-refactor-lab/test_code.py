@@ -1,5 +1,5 @@
 import pytest
-
+ 
 from main import bubble_sort, sum_of_squares
 
 
